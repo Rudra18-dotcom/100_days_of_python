@@ -9,7 +9,7 @@ files:
   - name: solution.py
     visible: true
     learner_created: false
-  - name: Blackjack.py
+  - name: PY.gitignore
     visible: true
     learner_created: true
 status: Solved
