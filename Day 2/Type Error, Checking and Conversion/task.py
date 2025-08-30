@@ -1,0 +1,1 @@
+print("Number of letters in your name: " + str(input('Enter your name')))
